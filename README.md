@@ -40,7 +40,7 @@ All exposed controls, including **width**, **thickness**, and **corner radius**,
 
 ## Printing and fitting
 
-- I used flexible **TPU 95A**. Material, temperature, printer and slicer settings will affect flex and strength.
+- I used flexible **TPU 95A**. Material, temperature, printer and slicer settings will affect flex and strength. For maximum strength, use 100% infill. I used zigzag. pattern.
 - Print the **template** or **cone tests** first to check fit before printing a full mudflap.
 - No temporary supports are included. Let the slicer generate any required supports.
 - Check that both factory fasteners engage properly and that the cone floors retain the screw heads securely.
